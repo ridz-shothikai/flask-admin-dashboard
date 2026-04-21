@@ -27,7 +27,7 @@ bcrypt==4.1.2
 psutil==5.9.6
 
 # Environment Variables
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Utilities
 pytz==2023.3
